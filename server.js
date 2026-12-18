@@ -11,9 +11,10 @@ dotenv.config();
 const app = express();
 
 // Allowed Frontend Origins
+
 const allowedOrigins = [
-  "https://vkcreations.online",
-  "https://www.vkcreations.online",
+  "https://cre8ivecoders.in",
+  "https://www.cre8ivecoders.in",
   "https://vishnu-portfolio-frontend.vercel.app",
   "http://localhost:3000",
 ];
